@@ -1,0 +1,17 @@
+[
+  {
+    "task": "Create a Python function that parses an AWS S3 bucket ARN and extracts the bucket name from it",
+    "format": "python",
+    "solution_criteria": "Function should accept an S3 ARN string (e.g., 'arn:aws:s3:::my-bucket-name') and return only the bucket name part. Should handle standard S3 ARNs and return None or raise an exception for invalid formats."
+  },
+  {
+    "task": "Generate an IAM policy JSON document that allows read-only access to a specific S3 bucket and all objects within it",
+    "format": "json",
+    "solution_criteria": "Valid IAM policy JSON with Version, Statement containing Effect: Allow, Principal or not specified, Action including s3:GetObject and s3:GetBucketLocation, and Resource specifying both bucket and bucket/* patterns. Should follow proper IAM policy structure."
+  },
+  {
+    "task": "Write a regular expression that validates AWS EC2 instance IDs",
+    "format": "regex",
+    "solution_criteria": "Regex should match valid EC2 instance ID format: starts with 'i-' followed by either 8 hexadecimal characters (old format) or 17 hexadecimal characters (new format). Should not match invalid formats or other AWS resource IDs."
+  }
+]
